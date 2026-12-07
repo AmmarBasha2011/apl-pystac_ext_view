@@ -1,0 +1,20 @@
+{
+  "name": "pystac_ext_view",
+  "package": "pystac-ext-view",
+  "version": "1.0.0",
+  "title": "مكتبة pystac_ext_view — مكتبة pystac للغة APL للغة APL",
+  "description": "مكتبة pystac للغة APL. كلمات عربية للغة APL تلف حزمة pystac.",
+  "entry": "pystac_ext_view_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pystac-ext-view"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pystac_ext_view"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pystac_ext_view"
+}
